@@ -1,0 +1,23 @@
+<svg
+  width="64"
+  height="64"
+  viewBox="0 0 64 64"
+  fill="none"
+  stroke="#FACC15"
+  stroke-width="3"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path d="M20 34 L32 24 L44 34 V48 H20 V34 Z" />
+  <path d="M26 48 V38 H38 V48" />
+
+  <path d="M14 18 C14 12 20 10 20 18 C20 24 14 26 14 18 Z" />
+  <path d="M17 26 V34" />
+
+  <path d="M50 18 C50 12 56 10 56 18 C56 24 50 26 50 18 Z" />
+  <path d="M53 26 V34" />
+
+  <path d="M4 48 C16 44 28 44 40 48" />
+  <path d="M12 54 C26 50 40 50 54 54" />
+</svg>

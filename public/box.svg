@@ -1,0 +1,22 @@
+<svg
+  width="80"
+  height="80"
+  viewBox="0 0 64 64"
+  fill="none"
+  stroke="#FACC15"
+  stroke-width="3"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  xmlns="http://www.w3.org/2000/svg"
+>
+
+  <!-- Thùng hộp -->
+  <path d="M8 20 L32 8 L56 20 V44 L32 56 L8 44 Z" />
+  <path d="M8 20 L32 32 L56 20" />
+  <path d="M32 32 V56" />
+
+  <!-- Dấu check trong vòng tròn -->
+  <circle cx="32" cy="20" r="10" />
+  <path d="M28 20 L31 23 L36 17" />
+
+</svg>

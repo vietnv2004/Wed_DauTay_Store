@@ -1,0 +1,30 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  fill="none"
+  stroke="#FACC15"
+  stroke-width="3"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <!-- Đầu -->
+  <circle cx="22" cy="14" r="8"></circle>
+
+  <!-- Nón -->
+  <path d="M14 12 L30 10 L31 14"></path>
+
+  <!-- Cổ áo -->
+  <path d="M16 22 L22 26 L28 22"></path>
+
+  <!-- Vai + thân -->
+  <path d="M10 30 C14 26 30 26 34 30"></path>
+  <path d="M10 30 L10 44"></path>
+  <path d="M34 30 L34 44"></path>
+
+  <!-- Tay + hộp -->
+  <path d="M34 34 L50 30 L52 46 L36 50 Z"></path>
+  <path d="M42 32 L42 26"></path>
+
+  <!-- Tay trái -->
+  <path d="M10 38 L22 42 L28 38"></path>
+</svg>

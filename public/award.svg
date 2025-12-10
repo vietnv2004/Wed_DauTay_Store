@@ -1,0 +1,27 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 64 64"
+  fill="none"
+  stroke="#FACC15"
+  stroke-width="3"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+
+  <!-- Huy hiệu -->
+  <circle cx="32" cy="18" r="10"></circle>
+  <polygon points="32,14 34,19 39,19 35,22 37,27 32,24 27,27 29,22 25,19 30,19"></polygon>
+
+  <!-- Dải ruy băng -->
+  <path d="M28 26 L26 34"></path>
+  <path d="M36 26 L38 34"></path>
+
+  <!-- Tay trái -->
+  <path d="M10 40 C12 34 18 30 26 32"></path>
+  <path d="M10 40 L10 48 C11 52 16 54 22 52"></path>
+
+  <!-- Tay phải -->
+  <path d="M54 40 C52 34 46 30 38 32"></path>
+  <path d="M54 40 L54 48 C53 52 48 54 42 52"></path>
+
+</svg>
